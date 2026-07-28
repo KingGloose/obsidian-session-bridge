@@ -1,0 +1,25 @@
+.bcs-notice {
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--interactive-accent);
+	border-radius: 6px;
+	padding: 0.8em 1em;
+	margin-bottom: 1.2em;
+	background: var(--background-secondary);
+}
+
+.bcs-notice strong {
+	display: block;
+	margin-bottom: 0.4em;
+	color: var(--text-normal);
+}
+
+.bcs-notice p {
+	margin: 0.3em 0 0;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	line-height: 1.5;
+}
+
+.bcs-blacklist-input {
+	width: 100%;
+}
